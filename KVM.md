@@ -1,7 +1,9 @@
-This project aims to provide fully functional VDI solution by using open source virtualization.
-
+# KVM-VDI KVM backend  
   
-**"KVM-VDI"** consists of three parts:
+Aim of this module is to provide fully functional VDI solution by
+using QEMU-KVM hypervisor.
+
+Module consists of three parts:
 
 * **Dashboard**. A webservice, which provides virtual machine control.
 * **Thin client**. A collection of scripts (thin_clients directory), which are run from thin client side (must be copied /usr/local/bin on thin client).
