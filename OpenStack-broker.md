@@ -1,4 +1,3 @@
-# OpenStack broker  
 ## Description
 
 Currently OpenStack provides HTML5 console connections only. This limits VDI functionality alot.
