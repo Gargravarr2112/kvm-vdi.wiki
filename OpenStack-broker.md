@@ -7,6 +7,8 @@ isolated OpenStack network to public network. It also performs ephemeral VM main
 
 ## ConsoleProxy module
 
+**Explanation**  
+
 This module performs redirection of SPICE channels.  
 
 **Syntax**
