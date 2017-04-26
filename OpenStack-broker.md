@@ -26,3 +26,12 @@ Port range, which broker will use for opening public connections is configured i
 
     [broker]
     port_range=13000:13020
+
+
+## VMBuild module
+
+This module performs ephemeral VM maintenance
+
+**Explanation**
+
+After client disconnects from his VDI VM, it has to be cleared of any information. If client does not reconnect to VDI VM in time, which is defined in  config.php `$return_to_pool_after`, system assumes, that machine should be recreated. Broker deletes VM and its image, creates new image by snapshotting its parent VM and spawns new VDI machine. If no error occurs, VDI VM is marked as available in VDI pool.
