@@ -10,8 +10,8 @@
         * [HTML5 SPICE client]
     * [Our practice]
 * [OpenStack][openstack]
-        * [VDI virtual machines][vdivirtualmachines]
-        * [OpenStack broker][openstackbroker]
+    * [VDI virtual machines][vdivirtualmachines]
+    * [OpenStack broker][openstackbroker]
 
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
