@@ -8,7 +8,7 @@
         * [Thin client][thinclientinstallation]
         * [Guest OS][guestosinstallation]
         * [HTML5 SPICE client][html5spiceclientinstllation]
-    * [Our practice]
+    * [Our practice][kvmourpractice]
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
     * [OpenStack broker][openstackbroker]
