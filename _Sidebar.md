@@ -2,6 +2,7 @@
 * [Home][home]
     * [KVM][kvm]
         * [Dashboard service][dashboardqemukvm]
+            * [Installation]
     * [OpenStack][openstack]
         * [VDI virtual machines][vdivirtualmachines]
         * [OpenStack broker][openstackbroker]
