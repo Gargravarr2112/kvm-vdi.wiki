@@ -5,9 +5,9 @@
     * [Installation]
         * [Dashboard service][dashboardinstallation]
         * [Hypervisor][hypervisorinstallation]
-        * [Thin client]
-        * [Guest OS]
-        * [HTML5 SPICE client]
+        * [Thin client][thinclientinstallation]
+        * [Guest OS][guestosinstallation]
+        * [HTML5 SPICE client][html5spiceclientinstllation]
     * [Our practice]
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
@@ -18,6 +18,10 @@
 [dashboardqemukvm]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-service-%28QEMU-KVM%29
 [dashboardinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-installation
 [hypervisorinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Hypervisor-installation
+[thinclientinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Thin-client-installation
+[guestosinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Guest-OS-installation
+[html5spiceclientinstllation]: https://github.com/Seitanas/kvm-vdi/wiki/HTML5-SPICE-client-installation
+[kvmourpractice]: https://github.com/Seitanas/kvm-vdi/wiki/KVM:-Our-practice
 [openstack]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack
 [vdivirtualmachines]: https://github.com/Seitanas/kvm-vdi/wiki/VDI-virtual-machines
 [openstackbroker]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack-broker
