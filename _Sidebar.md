@@ -16,6 +16,8 @@
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
 [dashboardqemukvm]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-service-%28QEMU-KVM%29
+[dashboardinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-installation
+[hypervisorinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Hypervisor-installation
 [openstack]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack
 [vdivirtualmachines]: https://github.com/Seitanas/kvm-vdi/wiki/VDI-virtual-machines
 [openstackbroker]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack-broker
