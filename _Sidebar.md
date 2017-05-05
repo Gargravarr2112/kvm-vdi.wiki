@@ -12,6 +12,7 @@
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
     * [OpenStack broker][openstackbroker]
+    * [vdi-wrapepr][vdiwrapper]
 
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
@@ -25,3 +26,4 @@
 [openstack]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack
 [vdivirtualmachines]: https://github.com/Seitanas/kvm-vdi/wiki/VDI-virtual-machines
 [openstackbroker]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack-broker
+[vdiwrapper]: https://github.com/Seitanas/kvm-vdi/wiki/vdi-wrapper
