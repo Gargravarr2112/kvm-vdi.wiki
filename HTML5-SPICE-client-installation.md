@@ -8,6 +8,12 @@ For this to work, you need to have websockify server running on dashboard server
 If dashboard is accessed from https, you need to add ssl certificates to websockify:  
 
     ./run --token-plugin TokenFile --token-source /tmp/kvm-vdi 5959 --cert=CERTFILE --key=KEYFILE --daemon
+  
+  
+You will have to edit `spice_html5/run.js` file:  
+https://github.com/Seitanas/kvm-vdi/blob/master/spice_html5/run.js#L215  
+Put `ws` if you are using HTTP or `wss` if you are using HTTPS.  
+  
 
 Make sure, that there is no firewall rules blocking connections from websockify server to hypervisor ports 59xx.  
 Also, if certificates are self-signed, SPICE console will not be available on Mozilla Firefox browser.  
