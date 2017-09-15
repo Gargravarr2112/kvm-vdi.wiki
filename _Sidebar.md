@@ -2,6 +2,7 @@
 * [Home][home]
 * [KVM][kvm]
     * [Dashboard service][dashboardqemukvm]
+    * [VDI-agent][vdiagentqemukvm]
     * [Installation]
         * [Dashboard service][dashboardinstallation]
         * [Hypervisor][hypervisorinstallation]
@@ -17,6 +18,7 @@
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
 [dashboardqemukvm]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-service-%28QEMU-KVM%29
+[vdiagentqemukvm]: https://github.com/Seitanas/kvm-vdi/wiki/VDI-Agent
 [dashboardinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Dashboard-installation
 [hypervisorinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Hypervisor-installation
 [thinclientinstallation]: https://github.com/Seitanas/kvm-vdi/wiki/Thin-client-installation
