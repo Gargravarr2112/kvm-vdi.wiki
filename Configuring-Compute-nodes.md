@@ -11,12 +11,11 @@ we need to do some configuration on each Compute node.
     ln -s /usr/local/VDI/vdi-wrapper /usr/local/VDI/qemu-system-x86_64
 
 **Configure AppArmor**
-  
-Open `/etc/apparmor.d/usr.sbin.libvirtd` and add following lines after line 57:
 
-      /usr/local/VDI/qemu-system-x86_64 rmix,
-      /usr/local/VDI/vdi-wrapper rmix,
-  
+Copy apparmor policy additions:
+
+    cp -r OpenStack/compute_node/etc/apparmor.d/ /etc/
+
 
 Open `/etc/apparmor.d/abstractions/libvirt-qemu` and add following lines after line 72:
 
