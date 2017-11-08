@@ -15,7 +15,7 @@
     * [OpenStack broker][openstackbroker]
     * [vdi-wrapepr][vdiwrapper]
     * [Installation]
-        * [Configuring Compute Nodes][computenodes]
+        * [Compute Nodes][computenodes]
 
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
