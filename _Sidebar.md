@@ -12,6 +12,7 @@
     * [Our practice][kvmourpractice]
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
+    * [Configuring Compute Nodes][computenodes]
     * [OpenStack broker][openstackbroker]
     * [vdi-wrapepr][vdiwrapper]
 
@@ -27,5 +28,6 @@
 [kvmourpractice]: https://github.com/Seitanas/kvm-vdi/wiki/KVM:-Our-practice
 [openstack]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack
 [vdivirtualmachines]: https://github.com/Seitanas/kvm-vdi/wiki/VDI-virtual-machines
+[computenodes]: https://github.com/Seitanas/kvm-vdi/wiki/Configuring-Compute-nodes
 [openstackbroker]: https://github.com/Seitanas/kvm-vdi/wiki/OpenStack-broker
 [vdiwrapper]: https://github.com/Seitanas/kvm-vdi/wiki/vdi-wrapper
