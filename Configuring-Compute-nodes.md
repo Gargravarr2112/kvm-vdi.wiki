@@ -18,7 +18,7 @@ Copy apparmor policy additions:
 
 
 Open `/etc/apparmor.d/abstractions/libvirt-qemu` and add following lines after  
-line 21 (`network inet6 stream`):
+line 21 (after `network inet6 stream`):
 
     /etc/kvm-vdi/ r,
     /etc/kvm-vdi/* r,
