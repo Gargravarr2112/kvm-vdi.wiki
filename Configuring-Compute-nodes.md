@@ -7,7 +7,7 @@ we need to do some configuration on each Compute node.
 
     cp -r OpenStack/compute_node/etc/kvm-vdi/ /etc/
     mkdir /usr/local/VDI
-    cp -r OpenStack/compute_node/vdi-wrapper /usr/local/VDI/
+    cp OpenStack/compute_node/vdi-wrapper /usr/local/VDI/
     ln -s /usr/local/VDI/vdi-wrapper /usr/local/VDI/qemu-system-x86_64
 
 **Configure AppArmor**
