@@ -17,16 +17,28 @@ Copy apparmor policy additions:
     cp -r OpenStack/compute_node/etc/apparmor.d/ /etc/
 
 
-Open `/etc/apparmor.d/abstractions/libvirt-qemu` and add following lines after line 72:
-
-    /usr/bin/python rmix,
-    /usr/local/VDI/qemu-system-x86_64 rmix,
-    /usr/local/VDI/vdi-wrapper rmix,
-
-Also, add lines below after line 167:
+Open `/etc/apparmor.d/abstractions/libvirt-qemu` and add following lines after  
+line 21 (`network inet6 stream`):
 
     /etc/kvm-vdi/ r,
     /etc/kvm-vdi/* r,
+    /usr/local/lib/python2.7/ r,
+    /usr/local/lib/python2.7/** r,
+    /usr/local/VDI/ r,
+    /usr/local/VDI/* r,
+    /usr/bin/python rmix,
+    /usr/local/VDI/qemu-system-x86_64 rmix,
+    /usr/local/VDI/vdi-wrapper rmix,
+    /usr/bin/python rmix,
+    /proc/** r,
+    /etc/python2.7/** r,
+    /sbin/ldconfig rmix,
+    /sbin/ldconfig-real rmix,
+    /tmp/* wr,
+    /sbin/ldconfig.real rmix,
+    /var/tmp/* rw,
+    /usr/share/pyshared/** r,
+
 
 Reload AppArmor: `invoke-rc.d apparmor reload`
 
