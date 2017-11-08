@@ -12,9 +12,10 @@
     * [Our practice][kvmourpractice]
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
-    * [Configuring Compute Nodes][computenodes]
     * [OpenStack broker][openstackbroker]
     * [vdi-wrapepr][vdiwrapper]
+    * [Installation]
+        * [Configuring Compute Nodes][computenodes]
 
 [home]: https://github.com/Seitanas/kvm-vdi/wiki
 [kvm]: https://github.com/Seitanas/kvm-vdi/wiki/KVM
