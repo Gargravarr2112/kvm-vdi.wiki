@@ -29,7 +29,6 @@ line 21 (after `network inet6 stream`):
     /usr/bin/python rmix,
     /usr/local/VDI/qemu-system-x86_64 rmix,
     /usr/local/VDI/vdi-wrapper rmix,
-    /usr/bin/python rmix,
     /proc/** r,
     /etc/python2.7/** r,
     /sbin/ldconfig rmix,
