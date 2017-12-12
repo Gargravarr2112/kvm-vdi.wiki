@@ -13,7 +13,7 @@
 * [OpenStack][openstack]
     * [VDI virtual machines][vdivirtualmachines]
     * [OpenStack broker][openstackbroker]
-    * [vdi-wrapepr][vdiwrapper]
+    * [vdi-wrapper][vdiwrapper]
     * [Installation]
         * [Compute Nodes][computenodes]
 
