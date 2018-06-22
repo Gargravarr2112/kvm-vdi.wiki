@@ -25,6 +25,8 @@ On dashboard server type:
     su VDI
     cd
     ssh-keygen -t rsa
+    mkdir -p /var/hyper_keys
+
 
 copy files from /home/VDI/.ssh to /var/hyper_keys folder.  
 Make files in `/var/hyper_keys` readable by webserver.  
