@@ -5,6 +5,14 @@ KVM-VDI uses Python version 2. You may experience problems with Python version 3
 
     apt-get install qemu-kvm libvirt-bin sudo python python-requests virtinst socat libxml-xpath-perl
 
+***Debian Stretch:***
+
+Since Debian Stretch the package libvirt-bin replaced with libvirt-daemon-system, libvirt-dev and libvirt-clients.
+
+
+    apt-get install qemu-kvm libvirt-daemon-system libvirt-dev libvirt-clients sudo python python-requests virtinst socat libxml-xpath-perl
+
+
 **NOTICE: Ubuntu apparmor!**  
 
 You must disable apparmor feature on hypervisors.  
